@@ -11,7 +11,7 @@ Pentru Bogdan. Paginile sunt HTML static, cu CSS și JS în fișier. Imaginile s
 | `Brain_Institute_Pagina_Sunt_Student.html` | Sunt student | https://braininstitute.ro/studenti |
 | `Brain_Institute_Dr_Anca_Visan.html` | Dr. Anca Vișan | https://braininstitute.ro/dr-anca-visan/ |
 | `Brain_Institute_Pagina_Meningiom.html` | Meningiom | https://braininstitute.ro/meningiom/ |
-| `Brain_Institute_A_Doua_Opinie.html` | A doua opinie (pagina e legată din toate cele de mai sus) | https://braininstitute.ro/a-doua-opinie/ |
+| `Brain_Institute_A_Doua_Opinie.html` | Second opinion (pagina e legată din toate cele de mai sus) | https://braininstitute.ro/second-opinion/ |
 
 Dacă URL-urile live diferă, actualizează `<link rel="canonical">` și `og:` din `<head>`, apoi linkurile interne. Linkurile dintre pagini folosesc acum numele fișierelor (de ex. `Brain_Institute_Pagina_Meningiom.html`) și trebuie înlocuite cu URL-urile finale.
 
