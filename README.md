@@ -2,6 +2,18 @@
 
 Pentru Bogdan. Paginile sunt HTML static, cu CSS și JS în fișier. Imaginile sunt în `img/`, cu nume optimizate pentru SEO.
 
+## Actualizare 15 decembrie 2026
+
+| Fișier | Ce s-a schimbat | URL propus |
+|---|---|---|
+| `Brain_Institute_A_Doua_Opinie.html` | Text nou în primul ecran și la întrebări frecvente | https://braininstitute.ro/second-opinion/ |
+| `Brain_Institute_Glioblastom.html` | Foto nouă în header, secțiuni noi (diagnostic molecular, ziua operației, rezultate), întrebări frecvente specifice, recenzii text în locul video-ului | https://braininstitute.ro/glioblastom/ |
+| `Brain_Institute_Glioblastom_Informatii_Complete.html` | Ghid complet, 21 de secțiuni, cu surse | https://braininstitute.ro/glioblastom/informatii-complete/ (de adăugat canonical) |
+| `Brain_Institute_Link.html` | Pagina „link în bio” pentru TikTok și Instagram (noindex) | https://braininstitute.ro/link |
+
+Cele 4 pagini sunt de sine stătătoare: imaginile sunt incluse în fișier.
+Urcă `img/glioblastom-dr-sebastian-pavel-microscop.jpg` la braininstitute.ro/img/: e imaginea de preview (og:image) a paginii Glioblastom.
+
 ## De implementat acum (prioritate)
 
 | Fișier | Pagină | URL propus (canonical deja setat) |
